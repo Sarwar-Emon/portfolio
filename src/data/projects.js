@@ -16,6 +16,18 @@ export const projects = [
     image: "",
   },
   {
+    title: "Deadline Guard",
+    subtitle: "Never miss an immigration deadline as an international student",
+    description:
+      "Enter the dates from your I-20 or EAD card and get your personal deadlines: OPT and STEM OPT windows, 30-day filing rules, grace periods and passport expiry, with a live countdown and a 90/150-day OPT unemployment counter. Also maps the path from F-1 to green card, explains 7 green card routes, has a start-from-zero guide for future students, and pulls new rules from the Federal Register API with daily reminder alerts.",
+    type: "Full-stack",
+    tech: ["React", "TypeScript", "FastAPI", "PostgreSQL", "SQLAlchemy", "JWT auth", "APScheduler", "Docker"],
+    highlight: "Live demo",
+    github: "https://github.com/Sarwar-Emon/deadline-guard",
+    demo: "https://deadline-guard-e0x8.onrender.com/",
+    image: "",
+  },
+  {
     title: "AI Study Buddy",
     subtitle: "RAG study assistant for your own PDFs",
     description:
@@ -96,18 +108,6 @@ export const projects = [
     tech: ["LLM", "PDF parsing", "Full-stack"],
     highlight: "",
     github: "https://github.com/Sarwar-Emon/lease-guard",
-    demo: "",
-    image: "",
-  },
-  {
-    title: "Deadline Guard",
-    subtitle: "A home base for international students in the US",
-    description:
-      "Tracks important deadlines, counts OPT unemployment days, collects official immigration news, and maps pathways from F-1 to work visas and beyond.",
-    type: "Full-stack",
-    tech: ["React", "Node.js", "REST API"],
-    highlight: "In progress",
-    github: "",
     demo: "",
     image: "",
   },
