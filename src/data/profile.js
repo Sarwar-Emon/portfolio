@@ -21,8 +21,7 @@ export const profile = {
   // Resume buttons at the top of the page.
   // Put the PDFs in /public/resumes/ . Leave file: "" to hide a button.
   resumes: [
-    { label: "SWE Resume", file: "/resumes/Sayem_Sarwar_Resume_SWE.pdf" },
-    { label: "AI/ML Resume", file: "/resumes/Sayem_Sarwar_Resume_AI.pdf" },
+    { label: "Resume", file: "/resumes/Sayem_Sarwar_Resume_AI_Engineer.pdf" },
   ],
   location: "Troy, Alabama, USA",
   status: "Open to SWE, AI/ML and research roles",
