@@ -1,0 +1,39 @@
+/* ============================================
+   COLORS & FONTS for the whole site.
+   Change a color here and it changes everywhere.
+   ============================================ */
+
+
+:root {
+  /* ---- LIGHT theme colors: change these to restyle the whole site ---- */
+  --bg: #f2f5fb;            /* page background (soft blue-grey) */
+  --bg-2: #e8edf6;          /* tags */
+  --card: #ffffff;          /* cards */
+  --ink: #0e1726;           /* main text (near black) */
+  --ink-2: #44506a;         /* normal text */
+  --muted: #8590a6;         /* small grey text */
+  --line: #dfe5ef;          /* borders */
+  --accent: #2350e0;        /* main color (blue) */
+  --accent-2: #f26b3a;      /* second color (orange) */
+  --accent-soft: #eaf0ff;   /* light blue for chips */
+  --shadow: 0 1px 2px rgba(16,24,40,.04), 0 16px 40px -20px rgba(16,24,40,.22);
+  --serif: "Instrument Serif", Georgia, serif;
+  --sans: "Inter Variable", system-ui, sans-serif;
+  --mono: "JetBrains Mono Variable", ui-monospace, monospace;
+  --max: 1120px;
+  color-scheme: light;
+}
+[data-theme="dark"] {
+  --bg: #0b1020;
+  --bg-2: #161d30;
+  --card: #111829;
+  --ink: #eef1f8;
+  --ink-2: #b4bcd0;
+  --muted: #7b86a0;
+  --line: #232b40;
+  --accent: #7c9bff;
+  --accent-2: #ff8c5f;
+  --accent-soft: #1a2546;
+  --shadow: 0 16px 40px -20px rgba(0,0,0,.7);
+  color-scheme: dark;
+}

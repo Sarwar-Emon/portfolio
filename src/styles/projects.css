@@ -1,0 +1,41 @@
+/* Project cards */
+@import "./filters.css";
+
+.proj-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; }
+.proj {
+  position: relative; display: flex; flex-direction: column;
+  background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 26px;
+  transition: transform .3s, box-shadow .3s, border-color .3s;
+}
+.proj:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--ink); }
+.proj-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.proj-type { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+.proj-hl { font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 99px; background: var(--ink); color: var(--bg); }
+.proj h3 { font-family: var(--serif); font-weight: 400; font-size: 30px; line-height: 1.05; }
+.proj-sub { color: var(--accent); font-size: 14.5px; margin: 8px 0 12px; }
+.proj-desc { font-size: 14.5px; color: var(--ink-2); flex: 1; }
+.tech { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
+.tech li { font-family: var(--mono); font-size: 11.5px; padding: 3px 8px; border-radius: 5px; background: var(--bg-2); color: var(--ink-2); }
+.proj-links { display: flex; gap: 16px; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
+.proj-links a { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 500; }
+.proj-links a:hover { color: var(--accent); }
+.proj-links svg { width: 16px; height: 16px; }
+
+/* Screenshot at the top of a card */
+.proj-img {
+  display: block; margin: -26px -26px 22px; aspect-ratio: 16 / 10; overflow: hidden;
+  border-radius: 17px 17px 0 0; border-bottom: 1px solid var(--line); background: var(--bg-2);
+}
+.proj-img img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; transition: transform .5s; }
+.proj:hover .proj-img img { transform: scale(1.04); }
+
+/* "Live demo" button */
+.proj-links a.live {
+  margin-left: auto; padding: 6px 14px; border-radius: 99px; background: var(--ink); color: var(--bg);
+  flex-direction: row;
+}
+.proj-links a.live:hover { background: var(--accent); color: #fff; }
+
+@media (max-width: 520px) {
+  .proj-grid { grid-template-columns: 1fr; }
+}

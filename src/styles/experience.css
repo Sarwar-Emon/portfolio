@@ -1,0 +1,17 @@
+/* Work experience timeline */
+
+.timeline { list-style: none; position: relative; }
+.timeline > li {
+  display: grid; grid-template-columns: 200px 1fr; gap: 32px; padding: 30px 0; border-top: 1px solid var(--line);
+}
+.timeline > li:last-child { border-bottom: 1px solid var(--line); }
+.t-period { font-family: var(--mono); font-size: 13px; color: var(--muted); padding-top: 6px; }
+.t-body h3 { font-family: var(--serif); font-weight: 400; font-size: 32px; line-height: 1.1; }
+.t-org { color: var(--accent); font-size: 15px; margin: 4px 0 12px; }
+.t-body ul { list-style: none; display: grid; gap: 6px; }
+.t-body ul li { position: relative; padding-left: 20px; color: var(--ink-2); font-size: 15.5px; }
+.t-body ul li::before { content: "→"; position: absolute; left: 0; color: var(--accent-2); }
+
+@media (max-width: 900px) {
+  .timeline > li { grid-template-columns: 1fr; gap: 6px; }
+}

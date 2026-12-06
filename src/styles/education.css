@@ -1,0 +1,21 @@
+/* Education cards, certifications, skills */
+
+.edu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.edu { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 28px; }
+.edu-period { font-family: var(--mono); font-size: 12px; color: var(--accent-2); text-transform: uppercase; letter-spacing: .08em; }
+.edu h3 { font-family: var(--serif); font-weight: 400; font-size: 28px; line-height: 1.15; margin: 12px 0 10px; }
+.edu-school { font-weight: 600; }
+.edu-place { font-size: 14px; color: var(--muted); }
+.edu-detail { font-size: 14.5px; color: var(--ink-2); margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; margin-top: 64px; }
+.sub { font-family: var(--mono); font-weight: 400; font-size: 12px; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); margin-bottom: 16px; }
+.certs { list-style: none; }
+.certs li { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.certs li:first-child { border-top: 1px solid var(--line); }
+.certs .muted { font-size: 13px; white-space: nowrap; }
+.skills { display: grid; gap: 18px; }
+.skill-group { font-size: 14px; font-weight: 600; }
+
+@media (max-width: 900px) {
+  .two-col, .edu-grid { grid-template-columns: 1fr; gap: 36px; }
+}

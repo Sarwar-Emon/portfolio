@@ -1,0 +1,20 @@
+/* Dark contact box at the bottom */
+
+.contact { padding-bottom: 80px; }
+.contact-card {
+  background: #0e1726; color: #fff; border: 1px solid var(--line); border-radius: 28px; padding: clamp(36px, 6vw, 72px);
+  position: relative; overflow: hidden;
+}
+.contact-card::after {
+  content: ""; position: absolute; right: -120px; top: -120px; width: 420px; height: 420px; border-radius: 50%;
+  background: radial-gradient(circle, var(--accent) 0%, transparent 65%); opacity: .7;
+}
+.contact-card .kicker { color: rgba(255,255,255,.6); }
+.contact-card h2 { font-size: clamp(48px, 8vw, 96px); }
+.contact-card .italic { color: var(--accent-2); }
+.contact-card p { max-width: 540px; font-size: 18px; margin: 22px 0 32px; opacity: .8; }
+.contact-card .btn.primary { background: #fff; color: #0e1726; border-color: #fff; position: relative; z-index: 1; }
+.contact-card .btn.primary:hover { background: var(--accent-2); border-color: var(--accent-2); color: #fff; }
+.contact-links { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 32px; position: relative; z-index: 1; }
+.contact-links a { display: inline-flex; align-items: center; gap: 8px; opacity: .75; transition: opacity .2s; }
+.contact-links a:hover { opacity: 1; }

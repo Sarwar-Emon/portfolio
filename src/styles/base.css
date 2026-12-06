@@ -1,0 +1,51 @@
+/* Basic page setup: body, links, buttons, shared helpers */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  transition: background .4s, color .4s;
+}
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+svg { width: 18px; height: 18px; flex-shrink: 0; }
+::selection { background: var(--accent); color: var(--bg); }
+
+
+.italic { font-style: italic; color: var(--accent); }
+.muted { color: var(--muted); }
+
+/* ---------- layout ---------- */
+main { max-width: var(--max); margin: 0 auto; padding: 0 28px; }
+.section { padding: 110px 0 20px; }
+.section-head { margin-bottom: 44px; }
+.kicker {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: .12em; color: var(--muted);
+}
+.kicker .num { color: var(--accent-2); }
+h2 {
+  font-family: var(--serif); font-weight: 400; font-size: clamp(40px, 6vw, 68px);
+  line-height: 1; letter-spacing: -.02em; margin-top: 14px;
+}
+h3 { font-weight: 600; letter-spacing: -.01em; }
+
+/* ---------- reveal animation ---------- */
+.reveal { opacity: 0; transform: translateY(22px); transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1); }
+.reveal.in { opacity: 1; transform: none; }
+.pop { animation: popIn .55s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes popIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .pop { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+
+@media (max-width: 900px) {
+  .section { padding-top: 80px; }
+}
+@media (max-width: 520px) {
+  main { padding-left: 18px; padding-right: 18px; }
+}

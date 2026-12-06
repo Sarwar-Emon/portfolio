@@ -1,0 +1,10 @@
+/* Line at the very bottom */
+
+.footer {
+  max-width: var(--max); margin: 0 auto; padding: 28px; display: flex; justify-content: space-between;
+  font-size: 13px; color: var(--muted); border-top: 1px solid var(--line);
+}
+
+@media (max-width: 520px) {
+  .footer { flex-direction: column; gap: 6px; }
+}

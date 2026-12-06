@@ -1,0 +1,30 @@
+/* Papers list */
+@import "./filters.css";
+
+.pubs { list-style: none; border-top: 1px solid var(--line); }
+.pub {
+  display: grid; grid-template-columns: 56px 1fr 70px; gap: 20px; padding: 28px 0;
+  border-bottom: 1px solid var(--line); transition: background .3s, padding .3s;
+}
+.pub:hover { background: var(--card); padding-left: 14px; padding-right: 14px; }
+.pub-idx { font-family: var(--mono); font-size: 13px; color: var(--muted); padding-top: 4px; }
+.pub-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 10px; }
+.status {
+  font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: .08em;
+  padding: 3px 9px; border-radius: 5px; border: 1px solid currentColor;
+}
+.s-published, .s-accepted { color: var(--accent); background: var(--accent-soft); border-color: transparent; }
+.s-submitted { color: var(--accent-2); }
+.s-in-prep { color: var(--muted); }
+.venue { font-size: 13.5px; color: var(--ink-2); font-style: italic; }
+.pub h3 { font-family: var(--serif); font-weight: 400; font-size: 25px; line-height: 1.2; letter-spacing: -.005em; }
+.pub h3 a { background: linear-gradient(var(--accent), var(--accent)) 0 100% / 0 1px no-repeat; transition: background-size .3s; }
+.pub h3 a:hover { background-size: 100% 1px; }
+.authors { font-size: 14px; color: var(--muted); margin-top: 10px; }
+.authors strong { color: var(--ink); font-weight: 600; }
+.pub-year { font-family: var(--serif); font-size: 26px; color: var(--muted); text-align: right; }
+
+@media (max-width: 900px) {
+  .pub { grid-template-columns: 1fr; gap: 6px; }
+  .pub-idx, .pub-year { display: none; }
+}
