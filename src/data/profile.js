@@ -24,7 +24,7 @@ export const profile = {
     { label: "Resume", file: "/resumes/Sayem_Sarwar_Resume_AI_Engineer.pdf" },
   ],
   location: "Troy, Alabama, USA",
-  status: "Open to SWE, AI/ML and research roles",
+  status: "Open to AI Engineer, Software Engineer and ML Engineer roles",
   email: "sayem.sarwa.emon@gmail.com",
   links: {
     github: "https://github.com/Sarwar-Emon",
